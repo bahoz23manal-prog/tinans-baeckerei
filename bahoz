@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Tinan's Bäckerei</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #e1a95f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #f4dcb3;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #5c3b1e;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+        }
+        footer {
+            background-color: #e1a95f;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tinan's Bäckerei</h1>
+    <p>Frisches Brot & süße Leckereien seit 1985</p>
+</header>
+
+<nav>
+    <a href="#home">Start</a>
+    <a href="#produkte">Produkte</a>
+    <a href="#kontakt">Kontakt</a>
+</nav>
+
+<section id="home">
+    <h2>Willkommen!</h2>
+    <p>Unsere Bäckerei bietet Ihnen täglich frisch gebackene Brote, Brötchen und süße Köstlichkeiten. Kommen Sie vorbei und genießen Sie den Duft von frisch Gebackenem!</p>
+</section>
+
+<section id="produkte">
+    <h2>Unsere Produkte</h2>
+    <ul>
+        <li>Roggenbrot</li>
+        <li>Krustenbrötchen</li>
+        <li>Buttercroissants</li>
+        <li>Schwarzwälder Kirschtorte</li>
+    </ul>
+</section>
+
+<section id="kontakt">
+    <h2>Kontakt & Öffnungszeiten</h2>
+    <p><strong>Adresse:</strong> Musterstraße 12, 12345 Musterstadt</p>
+    <p><strong>Telefon:</strong> 01234 567890</p>
+    <p><strong>Email:</strong> info@tinans-baeckerei.de</p>
+    <p><strong>Öffnungszeiten:</strong><br>
+        Mo-Fr: 6:00 - 18:00<br>
+        Sa: 6:00 - 14:00<br>
+        So: geschlossen
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Tinan's Bäckerei | <a href="#">Impressum</a> | <a href="#">Datenschutz</a></p>
+</footer>
+
+</body>
+</html>  
